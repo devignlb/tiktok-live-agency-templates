@@ -1,0 +1,7 @@
+Creator,Valid days,LIVE hours,Diamonds,Rule,Calculation,To pay
+Creator A,20,48,150000,"3 for every full 10,000 diamonds, from 15 valid days",15 x 3,45
+Creator B,12,30,90000,"3 for every full 10,000 diamonds, from 15 valid days",under 15 valid days,0
+Creator C,16,41,45000,"3 for every full 10,000 diamonds, from 15 valid days",4 x 3,12
+Agent,,,,"100 a month, plus 20 for each creator with at least 15 valid days",100 + 2 x 20,140
+Total,,,,,,197
+"All names, rules and figures are invented. TikTok publishes no standard for what an agency pays.",,,,,,
