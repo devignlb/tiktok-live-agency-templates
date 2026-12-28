@@ -17,15 +17,15 @@ Arquivos de trabalho gratuitos para quem dirige, ou quer abrir, uma agência de 
 
 ## Mais respostas
 
-- [Como abrir uma agência de TikTok LIVE](https://creatorapp.devignlb.com/pt-BR/how-to-start-a-tiktok-live-agency)
-- [Como uma agência de TikTok LIVE ganha dinheiro?](https://creatorapp.devignlb.com/pt-BR/how-do-tiktok-live-agencies-make-money)
-- [Como funcionam a comissão e os pagamentos?](https://creatorapp.devignlb.com/pt-BR/tiktok-live-agency-commission-and-payouts)
-- [O que deve constar no contrato de uma agência de TikTok LIVE?](https://creatorapp.devignlb.com/pt-BR/tiktok-live-agency-contract-checklist)
-- [Como conectar o TikTok LIVE Backstage](https://creatorapp.devignlb.com/pt-BR/connect-backstage)
+- [Como abrir uma agência de TikTok LIVE](https://creatorapp.devignlb.com/pt-br/how-to-start-a-tiktok-live-agency)
+- [Como uma agência de TikTok LIVE ganha dinheiro?](https://creatorapp.devignlb.com/pt-br/how-do-tiktok-live-agencies-make-money)
+- [Como funcionam a comissão e os pagamentos?](https://creatorapp.devignlb.com/pt-br/tiktok-live-agency-commission-and-payouts)
+- [O que deve constar no contrato de uma agência de TikTok LIVE?](https://creatorapp.devignlb.com/pt-br/tiktok-live-agency-contract-checklist)
+- [Como conectar o TikTok LIVE Backstage](https://creatorapp.devignlb.com/pt-br/connect-backstage)
 
 ## Quem fez
 
-A equipe do [CN Creator App](https://creatorapp.devignlb.com/pt-BR), um app para agências de TikTok LIVE no iPhone, no Android e na web. Estes arquivos funcionam sem ele. Quando a planilha ficar pequena, o app pode importá-la.
+A equipe do [CN Creator App](https://creatorapp.devignlb.com/pt-br), um app para agências de TikTok LIVE no iPhone, no Android e na web. Estes arquivos funcionam sem ele. Quando a planilha ficar pequena, o app pode importá-la.
 
 Não é um produto do TikTok nem orientação jurídica ou fiscal.
 

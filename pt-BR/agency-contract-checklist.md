@@ -32,4 +32,4 @@ Este checklist serve para preparar a conversa com o advogado. Não é orientaç�
 - [ ] Guarde cada mudança por escrito, com a data, junto do primeiro acordo.
 - [ ] Uma vez por ano, leiam o acordo juntos e vejam se ele ainda serve.
 
-https://creatorapp.devignlb.com/pt-BR/tiktok-live-agency-contract-checklist
+https://creatorapp.devignlb.com/pt-br/tiktok-live-agency-contract-checklist
