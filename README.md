@@ -1,3 +1,5 @@
+[English](README.md) | [Español](es/README.md) | [Português (Brasil)](pt-BR/README.md) | [Deutsch](de/README.md) | [Français](fr/README.md) | [Italiano](it/README.md) | [Bahasa Indonesia](id/README.md) | [Türkçe](tr/README.md) | [العربية](ar/README.md)
+
 # TikTok LIVE agency templates
 
 Free working files for people who run, or want to start, a TikTok LIVE agency (TikTok calls them creator networks). Use them, change them, translate them.
@@ -22,6 +24,7 @@ The longer explanation, column by column: [How do I track my TikTok LIVE creator
 - [How to start a TikTok LIVE agency](https://creatorapp.devignlb.com/how-to-start-a-tiktok-live-agency)
 - [How do TikTok LIVE agencies make money?](https://creatorapp.devignlb.com/how-do-tiktok-live-agencies-make-money)
 - [How do commission and payouts work?](https://creatorapp.devignlb.com/tiktok-live-agency-commission-and-payouts)
+- [How do I connect or sign in to TikTok LIVE Backstage?](https://creatorapp.devignlb.com/connect-backstage)
 - [What belongs in a TikTok LIVE agency contract?](https://creatorapp.devignlb.com/tiktok-live-agency-contract-checklist)
 
 ## Who made this
